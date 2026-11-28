@@ -1,4 +1,4 @@
-name: Test SceneCam on an emulator
+name: Test Photo & Video Settings Guide on an emulator
 
 on:
   push:
@@ -56,4 +56,4 @@ jobs:
           find test-out -type f -empty -delete
           gh release delete scenecam-test --yes --cleanup-tag || true
           gh release create scenecam-test test-out/* --target "$GITHUB_SHA" --prerelease --latest=false \
-            --title "SceneCam emulator test" --notes "Screenshots and logs from ${GITHUB_SHA::7}"
+            --title "Photo & Video Settings Guide emulator test" --notes "Screenshots and logs from ${GITHUB_SHA::7}"

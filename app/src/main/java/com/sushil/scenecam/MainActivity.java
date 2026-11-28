@@ -51,10 +51,10 @@ public class MainActivity extends Activity {
         android.widget.ImageView logo = new android.widget.ImageView(this);
         logo.setImageResource(R.mipmap.ic_launcher);
         brandRow.addView(logo, new LinearLayout.LayoutParams(Ui.dp(this, 44), Ui.dp(this, 44)));
-        TextView title = Ui.text(this, "SceneCam", 30, Ui.ACCENT, true);
+        TextView title = Ui.text(this, "Photo & Video\nSettings Guide", 22, Ui.ACCENT, true);
         title.setPadding(Ui.dp(this, 10), 0, 0, 0);
         Ui.gradientText(title);
-        brandRow.addView(title);
+        brandRow.addView(title, new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f));
         root.addView(brandRow);
         root.addView(Ui.text(this, "Pro camera settings for every scene — made simple.", 14, Ui.MUTED, false));
 

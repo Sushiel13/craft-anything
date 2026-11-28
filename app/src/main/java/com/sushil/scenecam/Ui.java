@@ -57,7 +57,9 @@ final class Ui {
     /** Paints a TextView's letters with the brand gradient. */
     static void gradientText(TextView t) {
         t.post(() -> {
-            float w = t.getPaint().measureText(t.getText().toString());
+            float w = 0;
+            for (String line : t.getText().toString().split("\n"))
+                w = Math.max(w, t.getPaint().measureText(line));
             t.getPaint().setShader(new android.graphics.LinearGradient(0, 0, w, 0,
                     new int[]{0xFFF5A623, 0xFFFA7E1E, 0xFFD62976, 0xFF962FBF}, null,
                     android.graphics.Shader.TileMode.CLAMP));

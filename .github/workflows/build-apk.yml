@@ -1,4 +1,4 @@
-name: Build SceneCam APK
+name: Build Photo & Video Settings Guide APK
 
 on:
   push:
@@ -45,18 +45,18 @@ jobs:
           exit 0
 
       - name: Rename output
-        run: cp app/build/outputs/apk/debug/app-debug.apk SceneCam.apk
+        run: cp app/build/outputs/apk/debug/app-debug.apk PhotoVideoSettingsGuide.apk
 
       - uses: actions/upload-artifact@v4
         with:
-          name: SceneCam-apk
-          path: SceneCam.apk
+          name: PhotoVideoSettingsGuide-apk
+          path: PhotoVideoSettingsGuide.apk
 
       - name: Publish to the "latest" release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           gh release delete scenecam-latest --yes --cleanup-tag || true
-          gh release create scenecam-latest SceneCam.apk --target "$GITHUB_SHA" --latest=false \
-            --title "SceneCam (latest build)" \
-            --notes "Built from ${GITHUB_SHA::7}. Download SceneCam.apk on your Android phone and install it (allow 'install unknown apps' if asked)."
+          gh release create scenecam-latest PhotoVideoSettingsGuide.apk --target "$GITHUB_SHA" --latest=false \
+            --title "Photo & Video Settings Guide (latest build)" \
+            --notes "Built from ${GITHUB_SHA::7}. Download PhotoVideoSettingsGuide.apk on your Android phone and install it (allow 'install unknown apps' if asked)."

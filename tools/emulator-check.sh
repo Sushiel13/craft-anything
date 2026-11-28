@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Installs SceneCam on the emulator, walks through it like a person, saves screenshots + crash logs to test-out/.
+# Installs Photo & Video Settings Guide on the emulator, walks through it like a person, saves screenshots + crash logs to test-out/.
 set -u
 OUT=test-out
 mkdir -p "$OUT"

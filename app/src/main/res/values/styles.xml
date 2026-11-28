@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">SceneCam</string>
+    <string name="app_name">Photo &amp; Video Settings Guide</string>
 
     <color name="bg">#F6F6FA</color>
     <color name="card">#FFFFFF</color>
